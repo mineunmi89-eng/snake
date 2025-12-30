@@ -1,0 +1,35 @@
+body {
+  background-color: #f9f9ff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #5a5aff;
+}
+
+.score {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+canvas {
+  background-color: #ffffff;
+  border: 3px solid #b5b5ff;
+  margin-top: 10px;
+}
+
+.info {
+  color: #666;
+  margin-top: 8px;
+}
+
+.game-over {
+  margin-top: 15px;
+  color: #ff4d4d;
+}
+
+.hidden {
+  display: none;
+}
